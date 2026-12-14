@@ -77,9 +77,6 @@ export default function Home() {
                     <p>As an independent software engineer, I&#39;m contributing to several
                         projects:</p>
                     <ul className="list-disc list-inside space-y-1 mt-2">
-                    <li><a href="https://sportera.cz/" className="text-blue-600 hover:underline">Sportera</a>, a
-                            platform that maps public sports facilities,
-                        </li>
                         <li><a href="https://decathlon.cz/" className="text-blue-600 hover:underline">decathlon.cz</a>,
                             an e-commerce platform for sports
                             equipment,
@@ -93,6 +90,10 @@ export default function Home() {
                 <h2 id="achievements" className="text-3xl font-medium mb-4 mt-8">Achievements</h2>
                 <h3 id="2025" className="text-xl font-medium my-2">2025</h3>
                 <ul className="list-disc list-inside space-y-1">
+                    <li>As Lead Developer, helped grow <a href="https://sportera.cz/"
+                                                            className="text-blue-600 hover:underline">Sportera</a>, a
+                        platform that maps public sports facilities and sports events.
+                    </li>
                     <li>Saved 900 hours annually by building an internal platform for managing B-stock products.</li>
                     <li>Modernized a legacy corporate platform and extended its functionality with new modules for
                         checkout,
