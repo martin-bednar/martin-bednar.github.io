@@ -41,10 +41,11 @@ As an independent software engineer, I'm currently contributing to the developme
 - **Erasmus Exchange Program**  
   École Centrale de Nantes, Control and Robotics department (2023 - 2024)
 - **Master's Degree in Software Engineering**  
-    Czech Technical University in Prague, Faculty of Information Technology (expected to graduate in 2026)
+    Czech Technical University in Prague, Faculty of Information Technology (2026)
 
 ## Publications
 - Remote Function Calls for Haskell Applications (2022). Bachelor's Thesis, Czech Technical University in Prague. [Online](https://dspace.cvut.cz/handle/10467/102069)
+- AI Storefront: Design and Implementation of a Conversational Interface Prototype in E-commerce (2026). Master's Thesis, Czech Technical University in Prague. [Published online](https://dspace.cvut.cz/entities/publication/227855dc-5090-4e62-a9f5-aac2fae52930)
 
 ## Technical Skills
 

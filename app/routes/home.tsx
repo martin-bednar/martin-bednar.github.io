@@ -146,7 +146,7 @@ export default function Home() {
                     </li>
                     <li><strong className="font-medium">Master&#39;s Degree in Software Engineering</strong><br/> Czech
                         Technical University in
-                        Prague, Faculty of Information Technology (expected to graduate in 2026)
+                        Prague, Faculty of Information Technology (2026)
                     </li>
                 </ul>
                 <h2 id="publications" className="text-3xl font-medium mb-4 mt-8">Publications</h2>
@@ -155,6 +155,11 @@ export default function Home() {
                         (2022).</strong> Bachelor&#39;s Thesis, Czech Technical
                         University in Prague. <a href="https://dspace.cvut.cz/handle/10467/102069"
                                                  className="text-blue-600 hover:underline">Published online</a></li>
+                    <li><strong className="font-medium">AI Storefront: Design and Implementation of a Conversational
+                        Interface Prototype in E-commerce (2026).</strong> Master&#39;s Thesis, Czech Technical
+                        University in Prague. <a
+                            href="https://dspace.cvut.cz/entities/publication/227855dc-5090-4e62-a9f5-aac2fae52930"
+                            className="text-blue-600 hover:underline">Published online</a></li>
                 </ul>
                 <h2 id="technical-skills" className="text-3xl font-medium mb-4 mt-8">Technical Skills</h2>
                 <ul className="space-y-2">
