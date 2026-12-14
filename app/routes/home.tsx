@@ -103,34 +103,6 @@ export default function Home() {
           favorite work lies in translating complex business needs into
           effective technical solutions.
         </p>
-        <div className="my-4">
-          <p>
-            As an independent software engineer, I&#39;m contributing to several
-            projects:
-          </p>
-          <ul className="list-disc list-inside space-y-1 mt-2">
-            <li>
-              <a
-                href="https://decathlon.cz/"
-                className="text-blue-600 hover:underline"
-              >
-                decathlon.cz
-              </a>
-              , an e-commerce platform for sports equipment,
-            </li>
-            <li>
-              and an internal platform dedicated to business process
-              optimization at{" "}
-              <a
-                href="https://www.decathlon.cz/SDblog_lp-7UOV4P"
-                className="text-blue-600 hover:underline"
-              >
-                Decathlon CZ - Sustainability
-              </a>
-              .
-            </li>
-          </ul>
-        </div>
         <h2 id="achievements" className="text-3xl font-medium mb-4 mt-8">
           Achievements
         </h2>
@@ -140,8 +112,14 @@ export default function Home() {
         <ul className="list-disc list-inside space-y-1">
           <li>
             Led the development of a disruptive AI-powered shopping tool for
-            sports equipment, generating 6x higher revenue per session than the
-            traditional e-commerce experience.
+            <a
+              href="https://decathlon.cz/"
+              className="text-blue-600 hover:underline"
+            >
+              decathlon.cz
+            </a>
+            , generating 6x higher revenue per session than the traditional
+            e-commerce experience.
           </li>
           <li>
             Built an agentic AI tool for planning athletes' nutrition for{" "}
