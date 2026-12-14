@@ -168,7 +168,7 @@ export default function Home() {
                     <li><strong>Frontend:</strong> JavaScript, TypeScript, React, Vue, Svelte, HTML, CSS</li>
                     <li><strong>Backend:</strong> Node.js, Express, Nest.js, PHP, Python, Haskell</li>
                     <li><strong>Databases:</strong> PostgreSQL, MySQL, SQLite, Firebase, Supabase</li>
-                    <li><strong>DevOps:</strong> Docker, Git, CI/CD, Google Cloud Platform, Netlify</li>
+                    <li><strong>DevOps:</strong> Terraform, Docker, Git, CI/CD, Google Cloud Platform, Netlify</li>
                     <li><strong>Testing:</strong> Storybook, Jest, Playwright</li>
                 </ul>
             </main>
